@@ -10,7 +10,7 @@ public class SuperMarket {
         Scanner scanner = new Scanner(System.in);
 
 
-        ArrayList<item.Item> items = new ArrayList<>();
+        ArrayList<Item> items = new ArrayList<>();
 
         System.out.print("Enter number of items purchased: ");
         int numberOfItems = scanner.nextInt();
